@@ -1,0 +1,14 @@
+{
+  "source_identifier": "chirps-v2",
+  "name": "CHIRPS v2",
+  "provider": "Climate Hazards Center, UC Santa Barbara / USGS",
+  "access_url": "https://data.chc.ucsb.edu/products/CHIRPS-2.0/",
+  "license": "Public domain / CC0 waiver as stated by the Climate Hazards Center.",
+  "dataset_version": "2.0",
+  "coverage": "50S-50N, all longitudes, 0.05 degree grid",
+  "temporal_coverage": "1981 to near-present",
+  "measurement_candidates": ["precipitation mm"],
+  "ingestion_status": "adapter_ready_zonal_extraction_not_acquired",
+  "citation": "Funk, C. et al. (2015), The climate hazards infrared precipitation with stations—a new environmental record for monitoring extremes, Scientific Data 2, 150066. doi:10.1038/sdata.2015.66",
+  "notes": ["CHIRPS is a gridded satellite-and-station precipitation estimate, not a local rain gauge observation.", "A documented region polygon and zonal extraction method are required before import.", "CHIRPS v3 availability exists; this manifest records v2 only because units/licensing were reviewed from the official CHIRPS v2 page."]
+}

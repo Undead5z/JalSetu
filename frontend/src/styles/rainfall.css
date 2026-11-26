@@ -1,0 +1,29 @@
+@layer components {
+  .js-rainfall-page { @apply space-y-6; }
+  .js-rainfall-page > h1 { @apply font-heading text-3xl font-extrabold tracking-tight text-navy; }
+  .js-rainfall-page select, .js-intelligence select, .js-groundwater select, .js-surface-water select { @apply h-11 min-w-32 rounded-[10px] border border-line bg-white px-3 text-sm font-medium text-navy shadow-sm outline-none transition focus:border-teal focus:ring-4 focus:ring-teal/15; }
+  .js-rainfall-page > div:first-of-type { @apply flex flex-wrap items-center gap-3 rounded-[14px] border bg-white p-4 shadow-sm; }
+  .js-rainfall-page .js-card { @apply p-5; }
+  .js-rainfall-page .js-card > b { @apply block text-sm font-semibold text-muted; }
+  .js-rainfall-page .js-card > b + p { @apply mt-2 text-2xl font-bold text-navy; }
+  .js-rainfall-page .recharts-cartesian-grid-horizontal line { stroke:#dce6ed; }
+  .js-rainfall-page table { @apply w-full border-separate border-spacing-0 text-left text-sm; }
+  .js-rainfall-page th { @apply border-b bg-[#f3f7fa] px-4 py-3 font-semibold text-navy; }
+  .js-rainfall-page td { @apply border-b px-4 py-3 text-muted; }
+  .js-rainfall-page th:first-child { @apply rounded-l-lg; } .js-rainfall-page th:last-child { @apply rounded-r-lg; }
+  .js-groundwater .js-station-list__items button { @apply items-start gap-3 py-3; }
+  .js-groundwater .js-station-list__items button span { @apply min-w-0 flex-1; }
+  .js-groundwater .js-station-list__items button small { @apply ml-7 block max-w-full break-all text-left; }
+  .js-groundwater__filters { @apply flex flex-wrap items-end gap-4 rounded-[14px] border bg-white p-4 shadow-sm; }
+  .js-groundwater__filters label { @apply flex min-w-44 flex-col gap-1.5 text-sm font-semibold text-navy; }
+  .js-groundwater__filters p { @apply basis-full text-sm text-muted; }
+  .js-intelligence__coverage > article { @apply rounded-[14px] border bg-white p-5 shadow-sm; }
+  .js-intelligence__coverage > article span,.js-intelligence__coverage > article small { @apply block text-sm text-muted; }
+  .js-intelligence__coverage > article strong { @apply my-2 block text-3xl font-bold text-navy; }
+  .js-intelligence__charts { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .js-intelligence > .js-quality-flags { @apply block rounded-[14px] border border-line bg-white p-5 shadow-sm; }
+  .js-intelligence > .js-quality-flags p { @apply mt-3 text-sm leading-6 text-muted; }
+  .js-intelligence > .js-quality-flags a { @apply mt-4 inline-flex font-semibold text-teal hover:underline; }
+  .js-intelligence__intro > div { @apply flex flex-wrap items-center gap-3; }
+  @media(max-width:767px){ .js-intelligence__charts { grid-template-columns:1fr; } }
+}

@@ -1,0 +1,22 @@
+{
+  "source_identifier": "karnataka-gw-telemetry-6-hourly-user-supplied-2021-2025",
+  "name": "Karnataka groundwater telemetry six-hourly (user supplied)",
+  "provider": "Karnataka GW (as supplied in CSV Agency column)",
+  "access_url": null,
+  "license": null,
+  "dataset_version": "2021-2025",
+  "original_file": "gwl_tel_6_hourly_karnataka_gw_ka_2021_2025.csv",
+  "sha256": "770d69aaa54e7ae739233967aea80204600e5dd45c415c90a8cb4f3139cb2c55",
+  "format": "CSV",
+  "measurement_header": "Groundwater Level Telemetry 6 Hourly (meter)",
+  "measurement_unit_as_labeled": "meter",
+  "measurement_semantics": "unverified",
+  "datum": "unverified",
+  "temporal_label": "2021-2025",
+  "ingestion_status": "station_metadata_imported_raw_observations_blocked",
+  "notes": [
+    "This manifest describes a user-supplied source file, not an independently verified official publication.",
+    "The source does not document whether telemetry values are depth below ground level, elevation relative to a datum, or another groundwater-level convention.",
+    "Raw observations are not imported until the datum, unit semantics, source URL and licence are verified and the schema supports six-hour timestamps."
+  ]
+}

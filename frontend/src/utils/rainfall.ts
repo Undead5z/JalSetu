@@ -1,0 +1,4 @@
+import type { Observation } from '../types/environment'
+export type RainfallComparison={baseline:Observation;comparison:Observation;difference:number;percentage:number|null}
+export function compareRainfall(baseline:Observation|undefined,comparison:Observation|undefined):RainfallComparison|null{if(!baseline||!comparison||!Number.isFinite(baseline.value)||!Number.isFinite(comparison.value)||baseline.unit!==comparison.unit||baseline.measurement_type!==comparison.measurement_type)return null;return{baseline,comparison,difference:comparison.value-baseline.value,percentage:baseline.value===0?null:(comparison.value-baseline.value)/baseline.value*100}}
+export function uniquePeriod(records:Observation[],date:string){const matches=records.filter(x=>x.observation_date===date);return matches.length===1?matches[0]:undefined}

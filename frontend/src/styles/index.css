@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap');
+@import './landing.css';
+@import './dashboard.css';
+@import './surface-water.css';
+@import './groundwater.css';
+@import './intelligence.css';
+@import './ai-assessment.css';
+@import './auth.css';
+@import './reports.css';
+@import './rainfall.css';
+@import './admin.css';
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { --js-navy:#12324A; --js-teal:#087E8B; --js-teal-hover:#066875; --js-river:#2563A6; --js-emerald:#16856D; --js-bg:#F5F9FC; --js-card:#fff; --js-soft-teal:#E6F5F3; --js-soft-blue:#EAF4F8; --js-border:#D9E5EC; --js-muted:#668094; --js-rain:#D59A36; --js-warning:#C58B22; --js-danger:#C94C4C; --js-ai:#7658B5; --js-shadow:0 8px 24px rgb(18 50 74 / .07); --js-radius:14px; }
+@layer base { * { @apply border-line; } html { scroll-behavior:smooth; } body { @apply m-0 min-w-[320px] bg-canvas font-sans text-navy antialiased; } button,input,select,textarea { font:inherit; } button { cursor:pointer; } button:disabled { cursor:not-allowed; } :focus-visible { outline:3px solid rgb(8 126 139 / .35); outline-offset:2px; } h1,h2,h3,p { margin:0; } }
+@layer components {
+ .js-button { @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-[10px] px-4 py-2.5 text-sm font-semibold transition duration-200 focus-visible:outline-none disabled:opacity-55; } .js-button--primary { @apply bg-teal text-white shadow-sm hover:-translate-y-0.5 hover:bg-[#066875] hover:shadow-md; } .js-button--secondary { @apply border bg-white text-navy hover:-translate-y-0.5 hover:border-teal hover:bg-[#E6F5F3]; } .js-button--ghost { @apply text-teal hover:bg-[#E6F5F3]; } .js-button__arrow { @apply transition-transform duration-200; } .js-button:hover .js-button__arrow { @apply translate-x-1; }
+ .js-icon-button { @apply grid size-9 place-items-center rounded-[10px] border bg-white text-navy transition hover:border-teal hover:bg-[#E6F5F3] disabled:cursor-not-allowed disabled:opacity-50; }
+ .js-card { @apply rounded-[14px] border bg-white p-5; box-shadow:var(--js-shadow); } .js-card--interactive { @apply cursor-pointer transition duration-200 hover:-translate-y-0.5 hover:border-teal hover:shadow-md; }
+ .js-metric-card { @apply relative overflow-hidden; } .js-metric-card__bar { @apply absolute inset-x-0 top-0 h-1; } .js-metric-card__bar--teal{background:var(--js-teal)} .js-metric-card__bar--blue{background:var(--js-river)} .js-metric-card__bar--amber{background:var(--js-rain)} .js-metric-card__bar--purple{background:var(--js-ai)} .js-metric-card p,.js-metric-card small { @apply text-sm text-muted; } .js-metric-card strong { @apply mt-3 block text-2xl font-bold text-navy; } .js-metric-card small { @apply mt-1 block; }
+ .js-chart { @apply p-0; } .js-chart header { @apply flex items-start justify-between gap-3 border-b px-5 py-4; } .js-chart h2 { @apply text-base font-bold; } .js-chart header p { @apply mt-1 text-xs text-muted; } .js-chart__body { @apply min-h-44 p-5; }
+ .js-source-badge { @apply inline-flex items-center gap-1.5 rounded-full bg-[#EAF4F8] px-2.5 py-1 text-xs font-medium text-river; } .js-quality { @apply inline-flex items-center gap-1.5 text-xs font-medium text-muted; } .js-quality span { @apply size-2 rounded-full bg-muted; } .js-quality--verified span{background:var(--js-emerald)} .js-quality--warning span{background:var(--js-warning)}
+ .js-skeleton { @apply animate-pulse rounded-lg bg-[#EAF4F8]; } .js-state { @apply flex max-w-xl flex-col items-start rounded-[14px] border border-dashed bg-white p-8 text-muted; } .js-state svg { @apply mb-4 text-teal; } .js-state--error svg { @apply text-danger; } .js-state h2 { @apply text-lg font-bold text-navy; } .js-state p { @apply mt-2 max-w-md text-sm leading-6; }
+ .js-map-panel { @apply relative min-h-[360px] overflow-hidden rounded-[14px] border bg-[#EAF4F8]; } .js-map-panel__grid { @apply absolute inset-0 opacity-70; background-image:linear-gradient(rgb(8 126 139 / .1) 1px,transparent 1px),linear-gradient(90deg,rgb(8 126 139 / .1) 1px,transparent 1px);background-size:32px 32px; } .js-map-panel__controls { @apply absolute right-3 top-3 z-10 flex flex-col gap-2; } .js-map-panel__content { @apply relative z-[1] p-5; } .js-map-panel__attribution { @apply absolute bottom-2 left-3 text-xs text-muted; }
+ .js-overlay { @apply fixed inset-0 z-50 grid place-items-center bg-navy/35 p-4; } .js-dialog { @apply w-full max-w-md rounded-[14px] bg-white p-5 shadow-xl; } .js-dialog header,.js-slide-over header { @apply mb-5 flex items-center justify-between; } .js-dialog h2,.js-slide-over h2 { @apply font-heading text-lg font-bold; } .js-slide-over { @apply absolute bottom-0 right-0 top-0 w-full max-w-md overflow-auto bg-white p-6 shadow-xl; }
+ .js-scroll-progress { @apply fixed inset-x-0 top-0 z-[60] h-1 origin-left bg-teal; }
+}
+.js-public-nav a { @apply relative text-sm font-medium text-muted transition hover:text-navy; } .js-public-nav a:not(.js-public-nav__cta):after { content:''; @apply absolute -bottom-2 left-0 h-px w-0 bg-teal transition-all duration-200; } .js-public-nav a:not(.js-public-nav__cta):hover:after { @apply w-full; } .js-public-nav a.js-public-nav__cta { @apply rounded-[10px] bg-teal px-3 py-2 font-semibold text-white hover:bg-[#066875] hover:text-white focus-visible:text-white; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior:auto; } *,::before,::after { animation-duration:.01ms!important; animation-iteration-count:1!important; transition-duration:.01ms!important; scroll-behavior:auto!important; } }

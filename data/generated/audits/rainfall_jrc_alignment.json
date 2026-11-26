@@ -1,0 +1,1442 @@
+[
+  {
+    "region_id": 1,
+    "district": "Haveri",
+    "month": "2022-01-01",
+    "rainfall_mm_month": 0.0,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 64.65075700416999,
+    "jrc_coverage": 100.0,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 1,
+    "district": "Haveri",
+    "month": "2022-02-01",
+    "rainfall_mm_month": 0.21840035915374756,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 56.86799363242184,
+    "jrc_coverage": 100.0,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 1,
+    "district": "Haveri",
+    "month": "2022-03-01",
+    "rainfall_mm_month": 6.873964309692383,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 53.76642200713444,
+    "jrc_coverage": 100.0,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 1,
+    "district": "Haveri",
+    "month": "2022-04-01",
+    "rainfall_mm_month": 74.94025421142578,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 24.886624785997583,
+    "jrc_coverage": 100.0,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 1,
+    "district": "Haveri",
+    "month": "2022-05-01",
+    "rainfall_mm_month": 252.98043823242188,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 39.660350596376205,
+    "jrc_coverage": 99.6647,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 1,
+    "district": "Haveri",
+    "month": "2022-06-01",
+    "rainfall_mm_month": 113.54615020751953,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 1.5876754593853353,
+    "jrc_coverage": 19.6607,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 1,
+    "district": "Haveri",
+    "month": "2022-07-01",
+    "rainfall_mm_month": 292.36468505859375,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 2.394501584742516,
+    "jrc_coverage": 2.9172,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 1,
+    "district": "Haveri",
+    "month": "2022-08-01",
+    "rainfall_mm_month": 171.3311004638672,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 3.7130563105718273,
+    "jrc_coverage": 11.6548,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 1,
+    "district": "Haveri",
+    "month": "2022-09-01",
+    "rainfall_mm_month": 143.95591735839844,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 55.30476892739986,
+    "jrc_coverage": 99.1958,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 1,
+    "district": "Haveri",
+    "month": "2022-10-01",
+    "rainfall_mm_month": 162.3708038330078,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 49.83951766986033,
+    "jrc_coverage": 96.8313,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 1,
+    "district": "Haveri",
+    "month": "2022-11-01",
+    "rainfall_mm_month": 1.5872972011566162,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 60.05825887372241,
+    "jrc_coverage": 99.992,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 1,
+    "district": "Haveri",
+    "month": "2022-12-01",
+    "rainfall_mm_month": 15.135626792907715,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 63.680124800611004,
+    "jrc_coverage": 100.0,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 2,
+    "district": "Shivamogga",
+    "month": "2022-01-01",
+    "rainfall_mm_month": 0.16176865994930267,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 365.61758046267636,
+    "jrc_coverage": 99.9993,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 2,
+    "district": "Shivamogga",
+    "month": "2022-02-01",
+    "rainfall_mm_month": 0.7591507434844971,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 328.211784070144,
+    "jrc_coverage": 99.9999,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 2,
+    "district": "Shivamogga",
+    "month": "2022-03-01",
+    "rainfall_mm_month": 16.408903121948242,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 296.8235233805737,
+    "jrc_coverage": 100.0,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 2,
+    "district": "Shivamogga",
+    "month": "2022-04-01",
+    "rainfall_mm_month": 73.60118103027344,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 188.9851273740903,
+    "jrc_coverage": 100.0,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 2,
+    "district": "Shivamogga",
+    "month": "2022-05-01",
+    "rainfall_mm_month": 248.15142822265625,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 144.7755168898807,
+    "jrc_coverage": 95.7528,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 2,
+    "district": "Shivamogga",
+    "month": "2022-06-01",
+    "rainfall_mm_month": 349.20263671875,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 16.556456359388847,
+    "jrc_coverage": 16.6782,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 2,
+    "district": "Shivamogga",
+    "month": "2022-07-01",
+    "rainfall_mm_month": 1318.17529296875,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 2.022151594427422,
+    "jrc_coverage": 0.135,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 2,
+    "district": "Shivamogga",
+    "month": "2022-08-01",
+    "rainfall_mm_month": 740.1243286132812,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 153.85176551154606,
+    "jrc_coverage": 6.0126,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 2,
+    "district": "Shivamogga",
+    "month": "2022-09-01",
+    "rainfall_mm_month": 310.0591125488281,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 358.6173726935931,
+    "jrc_coverage": 92.4542,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 2,
+    "district": "Shivamogga",
+    "month": "2022-10-01",
+    "rainfall_mm_month": 124.91117095947266,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 366.9898097019358,
+    "jrc_coverage": 96.8702,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 2,
+    "district": "Shivamogga",
+    "month": "2022-11-01",
+    "rainfall_mm_month": 8.522335052490234,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 367.785971138204,
+    "jrc_coverage": 99.473,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 2,
+    "district": "Shivamogga",
+    "month": "2022-12-01",
+    "rainfall_mm_month": 22.743906021118164,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 360.9249354082678,
+    "jrc_coverage": 99.999,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 3,
+    "district": "Udupi",
+    "month": "2022-01-01",
+    "rainfall_mm_month": 0.05923620983958244,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 42.75131414634886,
+    "jrc_coverage": 100.0,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 3,
+    "district": "Udupi",
+    "month": "2022-02-01",
+    "rainfall_mm_month": 0.8201460838317871,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 38.57082132116053,
+    "jrc_coverage": 100.0,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 3,
+    "district": "Udupi",
+    "month": "2022-03-01",
+    "rainfall_mm_month": 23.666227340698242,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 42.11522476549531,
+    "jrc_coverage": 100.0,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 3,
+    "district": "Udupi",
+    "month": "2022-04-01",
+    "rainfall_mm_month": 51.22863006591797,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 32.19012177100208,
+    "jrc_coverage": 99.5904,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 3,
+    "district": "Udupi",
+    "month": "2022-05-01",
+    "rainfall_mm_month": 329.9210205078125,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 32.56795676779462,
+    "jrc_coverage": 81.7175,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 3,
+    "district": "Udupi",
+    "month": "2022-06-01",
+    "rainfall_mm_month": 910.9490356445312,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 3.6157866220943857,
+    "jrc_coverage": 18.0174,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 3,
+    "district": "Udupi",
+    "month": "2022-07-01",
+    "rainfall_mm_month": 2551.51904296875,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 3.9809469729831815,
+    "jrc_coverage": 0.4512,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 3,
+    "district": "Udupi",
+    "month": "2022-08-01",
+    "rainfall_mm_month": 1429.5953369140625,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 12.941709700620457,
+    "jrc_coverage": 11.3897,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 3,
+    "district": "Udupi",
+    "month": "2022-09-01",
+    "rainfall_mm_month": 677.712158203125,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 37.00308587053529,
+    "jrc_coverage": 90.0387,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 3,
+    "district": "Udupi",
+    "month": "2022-10-01",
+    "rainfall_mm_month": 140.10281372070312,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 39.88100007109461,
+    "jrc_coverage": 99.4881,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 3,
+    "district": "Udupi",
+    "month": "2022-11-01",
+    "rainfall_mm_month": 49.91463088989258,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 40.37217097019754,
+    "jrc_coverage": 97.8796,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 3,
+    "district": "Udupi",
+    "month": "2022-12-01",
+    "rainfall_mm_month": 20.891252517700195,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 42.09110031566871,
+    "jrc_coverage": 100.0,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 4,
+    "district": "Uttara Kannada",
+    "month": "2022-01-01",
+    "rainfall_mm_month": 0.3569146990776062,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 259.3638666959914,
+    "jrc_coverage": 99.999,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 4,
+    "district": "Uttara Kannada",
+    "month": "2022-02-01",
+    "rainfall_mm_month": 1.20303213596344,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 238.05399787406304,
+    "jrc_coverage": 99.9999,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 4,
+    "district": "Uttara Kannada",
+    "month": "2022-03-01",
+    "rainfall_mm_month": 19.137346267700195,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 229.99366632832528,
+    "jrc_coverage": 100.0,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 4,
+    "district": "Uttara Kannada",
+    "month": "2022-04-01",
+    "rainfall_mm_month": 61.2471809387207,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 165.14048927239529,
+    "jrc_coverage": 100.0,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 4,
+    "district": "Uttara Kannada",
+    "month": "2022-05-01",
+    "rainfall_mm_month": 242.30055236816406,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 129.84613767485794,
+    "jrc_coverage": 95.5571,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 4,
+    "district": "Uttara Kannada",
+    "month": "2022-06-01",
+    "rainfall_mm_month": 561.0126342773438,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 7.906329781615257,
+    "jrc_coverage": 1.6616,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 4,
+    "district": "Uttara Kannada",
+    "month": "2022-07-01",
+    "rainfall_mm_month": 1389.3974609375,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 5.34783592241849,
+    "jrc_coverage": 0.5896,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 4,
+    "district": "Uttara Kannada",
+    "month": "2022-08-01",
+    "rainfall_mm_month": 738.319580078125,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 73.64303721688151,
+    "jrc_coverage": 11.6124,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 4,
+    "district": "Uttara Kannada",
+    "month": "2022-09-01",
+    "rainfall_mm_month": 421.5392761230469,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 213.16967166006816,
+    "jrc_coverage": 92.1221,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 4,
+    "district": "Uttara Kannada",
+    "month": "2022-10-01",
+    "rainfall_mm_month": 148.3634033203125,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 248.79534503071594,
+    "jrc_coverage": 96.4938,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 4,
+    "district": "Uttara Kannada",
+    "month": "2022-11-01",
+    "rainfall_mm_month": 9.673012733459473,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 260.58177090223575,
+    "jrc_coverage": 99.9998,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 4,
+    "district": "Uttara Kannada",
+    "month": "2022-12-01",
+    "rainfall_mm_month": 21.909713745117188,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 257.5250232928146,
+    "jrc_coverage": 99.9985,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 1,
+    "district": "Haveri",
+    "month": "2023-01-01",
+    "rainfall_mm_month": 0.00020492126350291073,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 60.5032186517094,
+    "jrc_coverage": 100.0,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 1,
+    "district": "Haveri",
+    "month": "2023-02-01",
+    "rainfall_mm_month": 0.22384357452392578,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 50.86804604467571,
+    "jrc_coverage": 100.0,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 1,
+    "district": "Haveri",
+    "month": "2023-03-01",
+    "rainfall_mm_month": 1.7819910049438477,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 40.13684826886268,
+    "jrc_coverage": 100.0,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 1,
+    "district": "Haveri",
+    "month": "2023-04-01",
+    "rainfall_mm_month": 7.90439510345459,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 28.504579047483176,
+    "jrc_coverage": 99.9391,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 1,
+    "district": "Haveri",
+    "month": "2023-05-01",
+    "rainfall_mm_month": 81.45494842529297,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 28.33416905116821,
+    "jrc_coverage": 100.0,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 1,
+    "district": "Haveri",
+    "month": "2023-06-01",
+    "rainfall_mm_month": 30.75401496887207,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 15.243517602002992,
+    "jrc_coverage": 95.1624,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 1,
+    "district": "Haveri",
+    "month": "2023-07-01",
+    "rainfall_mm_month": 206.38446044921875,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 18.434111290737725,
+    "jrc_coverage": 49.9475,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 1,
+    "district": "Haveri",
+    "month": "2023-08-01",
+    "rainfall_mm_month": 18.708189010620117,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 36.92915167494969,
+    "jrc_coverage": 96.4655,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 1,
+    "district": "Haveri",
+    "month": "2023-09-01",
+    "rainfall_mm_month": 24.121103286743164,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 16.720559980897306,
+    "jrc_coverage": 58.0551,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 1,
+    "district": "Haveri",
+    "month": "2023-10-01",
+    "rainfall_mm_month": 49.9230842590332,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 37.765579162000606,
+    "jrc_coverage": 100.0,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 1,
+    "district": "Haveri",
+    "month": "2023-11-01",
+    "rainfall_mm_month": 96.77825164794922,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 15.470504470061115,
+    "jrc_coverage": 98.9869,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 1,
+    "district": "Haveri",
+    "month": "2023-12-01",
+    "rainfall_mm_month": 39.48363494873047,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 37.94150556792789,
+    "jrc_coverage": 99.998,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 2,
+    "district": "Shivamogga",
+    "month": "2023-01-01",
+    "rainfall_mm_month": 0.16188399493694305,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 339.39013404841,
+    "jrc_coverage": 99.9991,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 2,
+    "district": "Shivamogga",
+    "month": "2023-02-01",
+    "rainfall_mm_month": 0.7645511627197266,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 293.7239765313375,
+    "jrc_coverage": 100.0,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 2,
+    "district": "Shivamogga",
+    "month": "2023-03-01",
+    "rainfall_mm_month": 1.3564410209655762,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 250.5082566562178,
+    "jrc_coverage": 100.0,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 2,
+    "district": "Shivamogga",
+    "month": "2023-04-01",
+    "rainfall_mm_month": 4.712048530578613,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 110.54582200625421,
+    "jrc_coverage": 97.2993,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 2,
+    "district": "Shivamogga",
+    "month": "2023-05-01",
+    "rainfall_mm_month": 74.31100463867188,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 163.77440410815572,
+    "jrc_coverage": 100.0,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 2,
+    "district": "Shivamogga",
+    "month": "2023-06-01",
+    "rainfall_mm_month": 201.305908203125,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 38.67864875766948,
+    "jrc_coverage": 75.8579,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 2,
+    "district": "Shivamogga",
+    "month": "2023-07-01",
+    "rainfall_mm_month": 904.75,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 39.70384448718083,
+    "jrc_coverage": 8.7457,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 2,
+    "district": "Shivamogga",
+    "month": "2023-08-01",
+    "rainfall_mm_month": 153.72161865234375,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 258.23337924899863,
+    "jrc_coverage": 90.7966,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 2,
+    "district": "Shivamogga",
+    "month": "2023-09-01",
+    "rainfall_mm_month": 68.1770248413086,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 55.21138669836303,
+    "jrc_coverage": 47.473,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 2,
+    "district": "Shivamogga",
+    "month": "2023-10-01",
+    "rainfall_mm_month": 65.46357727050781,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 246.49531507951536,
+    "jrc_coverage": 99.9529,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 2,
+    "district": "Shivamogga",
+    "month": "2023-11-01",
+    "rainfall_mm_month": 130.12892150878906,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 210.02369285039345,
+    "jrc_coverage": 98.6912,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 2,
+    "district": "Shivamogga",
+    "month": "2023-12-01",
+    "rainfall_mm_month": 46.82889938354492,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 250.33268892962587,
+    "jrc_coverage": 99.9847,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 3,
+    "district": "Udupi",
+    "month": "2023-01-01",
+    "rainfall_mm_month": 0.05892293155193329,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 39.4012879974133,
+    "jrc_coverage": 100.0,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 3,
+    "district": "Udupi",
+    "month": "2023-02-01",
+    "rainfall_mm_month": 0.8987857103347778,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 40.43562302544513,
+    "jrc_coverage": 100.0,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 3,
+    "district": "Udupi",
+    "month": "2023-03-01",
+    "rainfall_mm_month": 0.15382789075374603,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 40.2835067708575,
+    "jrc_coverage": 100.0,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 3,
+    "district": "Udupi",
+    "month": "2023-04-01",
+    "rainfall_mm_month": 2.6517653465270996,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 28.365352118475325,
+    "jrc_coverage": 96.3179,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 3,
+    "district": "Udupi",
+    "month": "2023-05-01",
+    "rainfall_mm_month": 95.81644439697266,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 39.01437743183027,
+    "jrc_coverage": 99.9587,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 3,
+    "district": "Udupi",
+    "month": "2023-06-01",
+    "rainfall_mm_month": 728.2557373046875,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 5.472942281058252,
+    "jrc_coverage": 34.4367,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 3,
+    "district": "Udupi",
+    "month": "2023-07-01",
+    "rainfall_mm_month": 2306.609375,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 6.758316525152534,
+    "jrc_coverage": 8.7529,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 3,
+    "district": "Udupi",
+    "month": "2023-08-01",
+    "rainfall_mm_month": 263.2071838378906,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 31.127015243620768,
+    "jrc_coverage": 88.703,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 3,
+    "district": "Udupi",
+    "month": "2023-09-01",
+    "rainfall_mm_month": 319.98974609375,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 4.215542039367527,
+    "jrc_coverage": 24.438,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 3,
+    "district": "Udupi",
+    "month": "2023-10-01",
+    "rainfall_mm_month": 125.96216583251953,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 20.645157307583297,
+    "jrc_coverage": 98.8463,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 3,
+    "district": "Udupi",
+    "month": "2023-11-01",
+    "rainfall_mm_month": 179.20852661132812,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 39.839078231881274,
+    "jrc_coverage": 99.5894,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 3,
+    "district": "Udupi",
+    "month": "2023-12-01",
+    "rainfall_mm_month": 64.36713409423828,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 40.833295459436435,
+    "jrc_coverage": 100.0,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 4,
+    "district": "Uttara Kannada",
+    "month": "2023-01-01",
+    "rainfall_mm_month": 0.3529171347618103,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 246.12709711357763,
+    "jrc_coverage": 99.9994,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 4,
+    "district": "Uttara Kannada",
+    "month": "2023-02-01",
+    "rainfall_mm_month": 1.20024836063385,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 234.69019412528968,
+    "jrc_coverage": 100.0,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 4,
+    "district": "Uttara Kannada",
+    "month": "2023-03-01",
+    "rainfall_mm_month": 0.2563413083553314,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 227.61953657089356,
+    "jrc_coverage": 100.0,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 4,
+    "district": "Uttara Kannada",
+    "month": "2023-04-01",
+    "rainfall_mm_month": 6.672212600708008,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 90.91752792081716,
+    "jrc_coverage": 86.1072,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 4,
+    "district": "Uttara Kannada",
+    "month": "2023-05-01",
+    "rainfall_mm_month": 79.23828125,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 211.53991410957005,
+    "jrc_coverage": 100.0,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 4,
+    "district": "Uttara Kannada",
+    "month": "2023-06-01",
+    "rainfall_mm_month": 281.3980407714844,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 73.12753199672886,
+    "jrc_coverage": 45.7697,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 4,
+    "district": "Uttara Kannada",
+    "month": "2023-07-01",
+    "rainfall_mm_month": 1482.8116455078125,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 50.89729787715571,
+    "jrc_coverage": 8.0662,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 4,
+    "district": "Uttara Kannada",
+    "month": "2023-08-01",
+    "rainfall_mm_month": 226.17376708984375,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 202.02546698466415,
+    "jrc_coverage": 82.4754,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 4,
+    "district": "Uttara Kannada",
+    "month": "2023-09-01",
+    "rainfall_mm_month": 124.49009704589844,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 124.61940170298851,
+    "jrc_coverage": 50.8211,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 4,
+    "district": "Uttara Kannada",
+    "month": "2023-10-01",
+    "rainfall_mm_month": 61.93890380859375,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 186.08683322883095,
+    "jrc_coverage": 99.7611,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 4,
+    "district": "Uttara Kannada",
+    "month": "2023-11-01",
+    "rainfall_mm_month": 118.40599822998047,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 187.95085831685137,
+    "jrc_coverage": 99.9847,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 4,
+    "district": "Uttara Kannada",
+    "month": "2023-12-01",
+    "rainfall_mm_month": 34.3612174987793,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 226.11985746631268,
+    "jrc_coverage": 99.9995,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 1,
+    "district": "Haveri",
+    "month": "2024-01-01",
+    "rainfall_mm_month": 8.331636428833008,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 29.63062844520396,
+    "jrc_coverage": 100.0,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 1,
+    "district": "Haveri",
+    "month": "2024-02-01",
+    "rainfall_mm_month": 0.25096628069877625,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 27.11463564931245,
+    "jrc_coverage": 100.0,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 1,
+    "district": "Haveri",
+    "month": "2024-03-01",
+    "rainfall_mm_month": 0.003306260332465172,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 17.560742947924894,
+    "jrc_coverage": 100.0,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 1,
+    "district": "Haveri",
+    "month": "2024-04-01",
+    "rainfall_mm_month": 60.811119079589844,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 14.596848514303035,
+    "jrc_coverage": 100.0,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 1,
+    "district": "Haveri",
+    "month": "2024-05-01",
+    "rainfall_mm_month": 112.21904754638672,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 10.479466218988694,
+    "jrc_coverage": 100.0,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 1,
+    "district": "Haveri",
+    "month": "2024-06-01",
+    "rainfall_mm_month": 125.40229797363281,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 1.5561348991674335,
+    "jrc_coverage": 33.8765,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 1,
+    "district": "Haveri",
+    "month": "2024-07-01",
+    "rainfall_mm_month": 193.86557006835938,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 0.22549644396568835,
+    "jrc_coverage": 1.059,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 1,
+    "district": "Haveri",
+    "month": "2024-08-01",
+    "rainfall_mm_month": 184.51754760742188,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 0.618269012182854,
+    "jrc_coverage": 1.0825,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 1,
+    "district": "Haveri",
+    "month": "2024-09-01",
+    "rainfall_mm_month": 80.05532836914062,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 7.832209873225667,
+    "jrc_coverage": 31.1837,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 1,
+    "district": "Haveri",
+    "month": "2024-10-01",
+    "rainfall_mm_month": 296.1983642578125,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 48.47269616223218,
+    "jrc_coverage": 98.1046,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 1,
+    "district": "Haveri",
+    "month": "2024-11-01",
+    "rainfall_mm_month": 13.07335090637207,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 62.050092829960164,
+    "jrc_coverage": 99.9325,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 1,
+    "district": "Haveri",
+    "month": "2024-12-01",
+    "rainfall_mm_month": 25.260927200317383,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 65.9805806384953,
+    "jrc_coverage": 99.9998,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 2,
+    "district": "Shivamogga",
+    "month": "2024-01-01",
+    "rainfall_mm_month": 12.757015228271484,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 236.5256062387022,
+    "jrc_coverage": 99.9994,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 2,
+    "district": "Shivamogga",
+    "month": "2024-02-01",
+    "rainfall_mm_month": 0.8816055655479431,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 220.95368806084963,
+    "jrc_coverage": 100.0,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 2,
+    "district": "Shivamogga",
+    "month": "2024-03-01",
+    "rainfall_mm_month": 0.03984833136200905,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 189.45223430139794,
+    "jrc_coverage": 100.0,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 2,
+    "district": "Shivamogga",
+    "month": "2024-04-01",
+    "rainfall_mm_month": 47.41897201538086,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 162.93516962666837,
+    "jrc_coverage": 100.0,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 2,
+    "district": "Shivamogga",
+    "month": "2024-05-01",
+    "rainfall_mm_month": 140.75440979003906,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 114.47489031542207,
+    "jrc_coverage": 99.9997,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 2,
+    "district": "Shivamogga",
+    "month": "2024-06-01",
+    "rainfall_mm_month": 510.58758544921875,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 22.914972670780234,
+    "jrc_coverage": 27.045,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 2,
+    "district": "Shivamogga",
+    "month": "2024-07-01",
+    "rainfall_mm_month": 1407.8060302734375,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 3.4896835741063583,
+    "jrc_coverage": 0.4919,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 2,
+    "district": "Shivamogga",
+    "month": "2024-08-01",
+    "rainfall_mm_month": 788.1776123046875,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 32.22442951604411,
+    "jrc_coverage": 1.3653,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 2,
+    "district": "Shivamogga",
+    "month": "2024-09-01",
+    "rainfall_mm_month": 146.61366271972656,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 158.57589560539108,
+    "jrc_coverage": 46.0221,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 2,
+    "district": "Shivamogga",
+    "month": "2024-10-01",
+    "rainfall_mm_month": 335.01416015625,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 313.25088566164516,
+    "jrc_coverage": 95.566,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 2,
+    "district": "Shivamogga",
+    "month": "2024-11-01",
+    "rainfall_mm_month": 17.313302993774414,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 379.51431185363504,
+    "jrc_coverage": 99.9759,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 2,
+    "district": "Shivamogga",
+    "month": "2024-12-01",
+    "rainfall_mm_month": 41.44450378417969,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 378.24898619458986,
+    "jrc_coverage": 99.9989,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 3,
+    "district": "Udupi",
+    "month": "2024-01-01",
+    "rainfall_mm_month": 19.128068923950195,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 39.97665555732496,
+    "jrc_coverage": 100.0,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 3,
+    "district": "Udupi",
+    "month": "2024-02-01",
+    "rainfall_mm_month": 0.8491313457489014,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 40.66852969255812,
+    "jrc_coverage": 100.0,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 3,
+    "district": "Udupi",
+    "month": "2024-03-01",
+    "rainfall_mm_month": 0.01452536229044199,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 39.77064834355134,
+    "jrc_coverage": 100.0,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 3,
+    "district": "Udupi",
+    "month": "2024-04-01",
+    "rainfall_mm_month": 27.872751235961914,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 31.591962128647612,
+    "jrc_coverage": 99.8287,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 3,
+    "district": "Udupi",
+    "month": "2024-05-01",
+    "rainfall_mm_month": 311.62310791015625,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 24.56438546894568,
+    "jrc_coverage": 99.9867,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 3,
+    "district": "Udupi",
+    "month": "2024-06-01",
+    "rainfall_mm_month": 1449.7900390625,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 6.13231408682841,
+    "jrc_coverage": 1.8223,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 3,
+    "district": "Udupi",
+    "month": "2024-07-01",
+    "rainfall_mm_month": 3255.82470703125,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 2.1936106753611195,
+    "jrc_coverage": 0.2443,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 3,
+    "district": "Udupi",
+    "month": "2024-08-01",
+    "rainfall_mm_month": 1567.115966796875,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 11.929258299619123,
+    "jrc_coverage": 27.2682,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 3,
+    "district": "Udupi",
+    "month": "2024-09-01",
+    "rainfall_mm_month": 397.3720397949219,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 18.931147527353122,
+    "jrc_coverage": 60.7918,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 3,
+    "district": "Udupi",
+    "month": "2024-10-01",
+    "rainfall_mm_month": 380.8253173828125,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 34.82161184805692,
+    "jrc_coverage": 98.0276,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 3,
+    "district": "Udupi",
+    "month": "2024-11-01",
+    "rainfall_mm_month": 34.57354736328125,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 38.6113688855388,
+    "jrc_coverage": 100.0,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 3,
+    "district": "Udupi",
+    "month": "2024-12-01",
+    "rainfall_mm_month": 72.7175521850586,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 40.723179608866204,
+    "jrc_coverage": 100.0,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 4,
+    "district": "Uttara Kannada",
+    "month": "2024-01-01",
+    "rainfall_mm_month": 11.929525375366211,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 223.1960596192,
+    "jrc_coverage": 99.9994,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 4,
+    "district": "Uttara Kannada",
+    "month": "2024-02-01",
+    "rainfall_mm_month": 1.259557843208313,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 220.6545094706607,
+    "jrc_coverage": 100.0,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 4,
+    "district": "Uttara Kannada",
+    "month": "2024-03-01",
+    "rainfall_mm_month": 0.10400152206420898,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 211.3249470328127,
+    "jrc_coverage": 100.0,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 4,
+    "district": "Uttara Kannada",
+    "month": "2024-04-01",
+    "rainfall_mm_month": 41.10517883300781,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 199.1217918637576,
+    "jrc_coverage": 99.9143,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 4,
+    "district": "Uttara Kannada",
+    "month": "2024-05-01",
+    "rainfall_mm_month": 146.33152770996094,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 166.45689017085834,
+    "jrc_coverage": 99.8901,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 4,
+    "district": "Uttara Kannada",
+    "month": "2024-06-01",
+    "rainfall_mm_month": 585.98876953125,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 21.42658058027122,
+    "jrc_coverage": 4.2782,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 4,
+    "district": "Uttara Kannada",
+    "month": "2024-07-01",
+    "rainfall_mm_month": 1694.0054931640625,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 21.21288517357946,
+    "jrc_coverage": 0.6848,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 4,
+    "district": "Uttara Kannada",
+    "month": "2024-08-01",
+    "rainfall_mm_month": 877.6830444335938,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 42.17341108474878,
+    "jrc_coverage": 9.5991,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 4,
+    "district": "Uttara Kannada",
+    "month": "2024-09-01",
+    "rainfall_mm_month": 223.83734130859375,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 72.18446587809572,
+    "jrc_coverage": 20.6346,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 4,
+    "district": "Uttara Kannada",
+    "month": "2024-10-01",
+    "rainfall_mm_month": 338.7969970703125,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 253.25051360018927,
+    "jrc_coverage": 98.8232,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 4,
+    "district": "Uttara Kannada",
+    "month": "2024-11-01",
+    "rainfall_mm_month": 18.146320343017578,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 266.36852270648563,
+    "jrc_coverage": 99.9866,
+    "status": "calendar_month_matched"
+  },
+  {
+    "region_id": 4,
+    "district": "Uttara Kannada",
+    "month": "2024-12-01",
+    "rainfall_mm_month": 58.21717834472656,
+    "rainfall_coverage": 100.0,
+    "jrc_water_km2": 258.4297469568771,
+    "jrc_coverage": 99.9862,
+    "status": "calendar_month_matched"
+  }
+]

@@ -1,0 +1,149 @@
+{
+  "files": [
+    {
+      "filename": "chirps-v3.0.2021.monthly.nc",
+      "bytes": 196014530,
+      "sha256": "698b53d76114ce2e87cf009fe37cb51a65b1e1081ea1ecc28b5c978d4b5c6fc1",
+      "variable": "precip",
+      "units": "mm/month",
+      "time_step": "month",
+      "times": [
+        "2021-01-01",
+        "2021-02-01",
+        "2021-03-01",
+        "2021-04-01",
+        "2021-05-01",
+        "2021-06-01",
+        "2021-07-01",
+        "2021-08-01",
+        "2021-09-01",
+        "2021-10-01",
+        "2021-11-01",
+        "2021-12-01"
+      ],
+      "resolution": [
+        0.049999237060546875,
+        0.0500030517578125
+      ],
+      "fill_value": "-9999.0",
+      "crs": "latitude/longitude degrees_north/degrees_east",
+      "status": "readable"
+    },
+    {
+      "filename": "chirps-v3.0.2022.monthly.nc",
+      "bytes": 192233101,
+      "sha256": "34fcca1e0e54040354748d66d462388accfa841da792426948bbbe241d1db436",
+      "variable": "precip",
+      "units": "mm/month",
+      "time_step": "month",
+      "times": [
+        "2022-01-01",
+        "2022-02-01",
+        "2022-03-01",
+        "2022-04-01",
+        "2022-05-01",
+        "2022-06-01",
+        "2022-07-01",
+        "2022-08-01",
+        "2022-09-01",
+        "2022-10-01",
+        "2022-11-01",
+        "2022-12-01"
+      ],
+      "resolution": [
+        0.049999237060546875,
+        0.0500030517578125
+      ],
+      "fill_value": "-9999.0",
+      "crs": "latitude/longitude degrees_north/degrees_east",
+      "status": "readable"
+    },
+    {
+      "filename": "chirps-v3.0.2023.monthly.nc",
+      "bytes": 197343872,
+      "sha256": "6ebf8d7f1d5e53380c2283dd27ace3312df81f6db289d3a8731b3c633daf6d6b",
+      "variable": "precip",
+      "units": "mm/month",
+      "time_step": "month",
+      "times": [
+        "2023-01-01",
+        "2023-02-01",
+        "2023-03-01",
+        "2023-04-01",
+        "2023-05-01",
+        "2023-06-01",
+        "2023-07-01",
+        "2023-08-01",
+        "2023-09-01",
+        "2023-10-01",
+        "2023-11-01",
+        "2023-12-01"
+      ],
+      "resolution": [
+        0.049999237060546875,
+        0.0500030517578125
+      ],
+      "fill_value": "-9999.0",
+      "crs": "latitude/longitude degrees_north/degrees_east",
+      "status": "readable"
+    },
+    {
+      "filename": "chirps-v3.0.2024.monthly.nc",
+      "bytes": 196568061,
+      "sha256": "632b324c57c32c86ef8e0f03e973da1c64f7f78d7a717ecc17ca207bb8363141",
+      "variable": "precip",
+      "units": "mm/month",
+      "time_step": "month",
+      "times": [
+        "2024-01-01",
+        "2024-02-01",
+        "2024-03-01",
+        "2024-04-01",
+        "2024-05-01",
+        "2024-06-01",
+        "2024-07-01",
+        "2024-08-01",
+        "2024-09-01",
+        "2024-10-01",
+        "2024-11-01",
+        "2024-12-01"
+      ],
+      "resolution": [
+        0.049999237060546875,
+        0.0500030517578125
+      ],
+      "fill_value": "-9999.0",
+      "crs": "latitude/longitude degrees_north/degrees_east",
+      "status": "readable"
+    },
+    {
+      "filename": "chirps-v3.0.2025.monthly.nc",
+      "bytes": 195548988,
+      "sha256": "abbc1681fa1063fcabc782623bb61bc6fd4287721dbb51d9952afbd271f59e8e",
+      "variable": "precip",
+      "units": "mm/month",
+      "time_step": "month",
+      "times": [
+        "2025-01-01",
+        "2025-02-01",
+        "2025-03-01",
+        "2025-04-01",
+        "2025-05-01",
+        "2025-06-01",
+        "2025-07-01",
+        "2025-08-01",
+        "2025-09-01",
+        "2025-10-01",
+        "2025-11-01",
+        "2025-12-01"
+      ],
+      "resolution": [
+        0.049999237060546875,
+        0.0500030517578125
+      ],
+      "fill_value": "-9999.0",
+      "crs": "latitude/longitude degrees_north/degrees_east",
+      "status": "readable"
+    }
+  ]
+}

@@ -1,0 +1,222 @@
+[
+  {
+    "region_id": 1,
+    "district": "Haveri",
+    "year": 2021,
+    "valid_months": 12,
+    "monthly_total": 1217.1626425981522,
+    "annual_value": 1217.16259765625,
+    "absolute_difference": 4.494190216064453e-05,
+    "relative_difference_percent": 3.692349916698392e-06,
+    "status": "complete"
+  },
+  {
+    "region_id": 1,
+    "district": "Haveri",
+    "year": 2022,
+    "valid_months": 12,
+    "monthly_total": 1235.3046380281448,
+    "annual_value": 1235.3046875,
+    "absolute_difference": 4.947185516357422e-05,
+    "relative_difference_percent": 4.004830198102379e-06,
+    "status": "complete"
+  },
+  {
+    "region_id": 1,
+    "district": "Haveri",
+    "year": 2023,
+    "valid_months": 12,
+    "monthly_total": 557.5181216006458,
+    "annual_value": 557.5181884765625,
+    "absolute_difference": 6.687591667287052e-05,
+    "relative_difference_percent": 1.199528877355755e-05,
+    "status": "complete"
+  },
+  {
+    "region_id": 1,
+    "district": "Haveri",
+    "year": 2024,
+    "valid_months": 12,
+    "monthly_total": 1099.9894619788975,
+    "annual_value": 1099.989501953125,
+    "absolute_difference": 3.997422754764557e-05,
+    "relative_difference_percent": 3.634055368407419e-06,
+    "status": "complete"
+  },
+  {
+    "region_id": 1,
+    "district": "Haveri",
+    "year": 2025,
+    "valid_months": 12,
+    "monthly_total": 955.7678084075451,
+    "annual_value": 959.091064453125,
+    "absolute_difference": 3.3232560455799103,
+    "relative_difference_percent": 0.3465005742155293,
+    "status": "complete"
+  },
+  {
+    "region_id": 2,
+    "district": "Shivamogga",
+    "year": 2021,
+    "valid_months": 12,
+    "monthly_total": 2982.078335404396,
+    "annual_value": 2982.078125,
+    "absolute_difference": 0.0002104043960571289,
+    "relative_difference_percent": 7.055629907654713e-06,
+    "status": "complete"
+  },
+  {
+    "region_id": 2,
+    "district": "Shivamogga",
+    "year": 2022,
+    "valid_months": 12,
+    "monthly_total": 3212.821214661002,
+    "annual_value": 3212.8212890625,
+    "absolute_difference": 7.440149784088135e-05,
+    "relative_difference_percent": 2.3157683277986397e-06,
+    "status": "complete"
+  },
+  {
+    "region_id": 2,
+    "district": "Shivamogga",
+    "year": 2023,
+    "valid_months": 12,
+    "monthly_total": 1651.6818792074919,
+    "annual_value": 1651.6817626953125,
+    "absolute_difference": 0.00011651217937469482,
+    "relative_difference_percent": 7.054154256965537e-06,
+    "status": "complete"
+  },
+  {
+    "region_id": 2,
+    "district": "Shivamogga",
+    "year": 2024,
+    "valid_months": 12,
+    "monthly_total": 3448.8087086118758,
+    "annual_value": 3448.808837890625,
+    "absolute_difference": 0.0001292787492275238,
+    "relative_difference_percent": 3.7485043475646453e-06,
+    "status": "complete"
+  },
+  {
+    "region_id": 2,
+    "district": "Shivamogga",
+    "year": 2025,
+    "valid_months": 12,
+    "monthly_total": 2613.2482213974,
+    "annual_value": 2613.2275390625,
+    "absolute_difference": 0.020682334899902344,
+    "relative_difference_percent": 0.0007914479160632973,
+    "status": "complete"
+  },
+  {
+    "region_id": 3,
+    "district": "Udupi",
+    "year": 2021,
+    "valid_months": 12,
+    "monthly_total": 5850.807983636856,
+    "annual_value": 5850.80859375,
+    "absolute_difference": 0.0006101131439208984,
+    "relative_difference_percent": 1.042784316295424e-05,
+    "status": "complete"
+  },
+  {
+    "region_id": 3,
+    "district": "Udupi",
+    "year": 2022,
+    "valid_months": 12,
+    "monthly_total": 6186.379531066865,
+    "annual_value": 6186.38037109375,
+    "absolute_difference": 0.0008400268852710724,
+    "relative_difference_percent": 1.3578649143466036e-05,
+    "status": "complete"
+  },
+  {
+    "region_id": 3,
+    "district": "Udupi",
+    "year": 2023,
+    "valid_months": 12,
+    "monthly_total": 4087.1796150505543,
+    "annual_value": 4087.179443359375,
+    "absolute_difference": 0.0001716911792755127,
+    "relative_difference_percent": 4.200725259432079e-06,
+    "status": "complete"
+  },
+  {
+    "region_id": 3,
+    "district": "Udupi",
+    "year": 2024,
+    "valid_months": 12,
+    "monthly_total": 7517.706754394807,
+    "annual_value": 7517.7080078125,
+    "absolute_difference": 0.001253417693078518,
+    "relative_difference_percent": 1.6672870132438635e-05,
+    "status": "complete"
+  },
+  {
+    "region_id": 3,
+    "district": "Udupi",
+    "year": 2025,
+    "valid_months": 12,
+    "monthly_total": 6135.977020025253,
+    "annual_value": 6140.64404296875,
+    "absolute_difference": 4.667022943496704,
+    "relative_difference_percent": 0.07600217356419815,
+    "status": "complete"
+  },
+  {
+    "region_id": 4,
+    "district": "Uttara Kannada",
+    "year": 2021,
+    "valid_months": 12,
+    "monthly_total": 3657.4094853401184,
+    "annual_value": 3657.409912109375,
+    "absolute_difference": 0.0004267692565917969,
+    "relative_difference_percent": 1.1668619784148338e-05,
+    "status": "complete"
+  },
+  {
+    "region_id": 4,
+    "district": "Uttara Kannada",
+    "year": 2022,
+    "valid_months": 12,
+    "monthly_total": 3614.460107624531,
+    "annual_value": 3614.460205078125,
+    "absolute_difference": 9.745359420776367e-05,
+    "relative_difference_percent": 2.6962143357076263e-06,
+    "status": "complete"
+  },
+  {
+    "region_id": 4,
+    "district": "Uttara Kannada",
+    "year": 2023,
+    "valid_months": 12,
+    "monthly_total": 2417.2996706068516,
+    "annual_value": 2417.299560546875,
+    "absolute_difference": 0.00011005997657775879,
+    "relative_difference_percent": 4.553013551736199e-06,
+    "status": "complete"
+  },
+  {
+    "region_id": 4,
+    "district": "Uttara Kannada",
+    "year": 2024,
+    "valid_months": 12,
+    "monthly_total": 3997.404935479164,
+    "annual_value": 3997.405029296875,
+    "absolute_difference": 9.381771087646484e-05,
+    "relative_difference_percent": 2.3469653484917677e-06,
+    "status": "complete"
+  },
+  {
+    "region_id": 4,
+    "district": "Uttara Kannada",
+    "year": 2025,
+    "valid_months": 12,
+    "monthly_total": 3220.1622821092606,
+    "annual_value": 3220.463134765625,
+    "absolute_difference": 0.3008526563644409,
+    "relative_difference_percent": 0.009341906544952145,
+    "status": "complete"
+  }
+]

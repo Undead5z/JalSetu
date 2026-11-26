@@ -1,0 +1,60 @@
+# Local environment and credentials (examples remain trackable)
+.env
+.env.*
+!.env.example
+*.local
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*.json
+
+# Python
+backend/.venv/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# JavaScript / Vite
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/*.tsbuildinfo
+
+# Local databases, user workspaces, and generated reports
+*.db
+*.sqlite
+*.sqlite3
+*.db-wal
+*.db-shm
+backend/generated-*.pdf
+backend/.pytest_cache/
+
+# Generated/cached geospatial outputs (not source algorithms)
+data/generated/jrc_comparisons/
+data/generated/jrc_overlays/
+data/generated/**/*.tmp
+
+# Downloaded scientific source data; acquisition is documented in DATA_SETUP.md
+data/raw/rainfall/chirps_v3/**/*.nc
+data/raw/surface_water/jrc_gsw_v15/**/*.tif
+data/raw/groundwater/**/*.csv
+data/raw/kwris/**/*.csv
+data/processed/groundwater/**/*.csv
+data/processed/groundwater/**/*.json
+
+# Presentation: retain lightweight review materials, exclude GitHub-incompatible video
+Project Presentation/JalSetu_Demo.mp4
+
+# Logs, temporary files, and OS/editor metadata
+*.log
+*.tmp
+*.bak
+*.swp
+*~
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

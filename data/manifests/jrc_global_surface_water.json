@@ -1,0 +1,14 @@
+{
+  "source_identifier": "jrc-global-surface-water-v1.5",
+  "name": "JRC Global Surface Water",
+  "provider": "European Commission Joint Research Centre",
+  "access_url": "https://global-surface-water.appspot.com/download",
+  "license": "Copernicus Programme data: free of charge without restriction of use; attribution required.",
+  "dataset_version": "1.5",
+  "coverage": "Global; 10 degree by 10 degree download tiles",
+  "temporal_coverage": "1984-2024 for long-term products; history coverage varies by product",
+  "measurement_candidates": ["surface water occurrence percent", "yearly water class", "water extent area"],
+  "ingestion_status": "adapter_ready_raw_file_not_acquired",
+  "citation": "Pekel, J.-F. et al. (2016), High-resolution mapping of global surface water and its long-term changes, Nature 540, 418-422. doi:10.1038/nature20584",
+  "notes": ["Monthly/Yearly History coverage must be checked before import.", "Collection 1 and Collection 2 co-registration caveat must be retained in quality metadata.", "No JRC tile has been downloaded or processed by this repository yet."]
+}

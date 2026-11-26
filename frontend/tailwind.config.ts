@@ -1,0 +1,3 @@
+import type { Config } from 'tailwindcss'
+
+export default { content: ['./index.html', './src/**/*.{ts,tsx}'], theme: { extend: { colors: { navy: '#12324A', teal: '#087E8B', 'teal-hover': '#066875', river: '#2563A6', emerald: '#16856D', canvas: '#F5F9FC', card: '#FFFFFF', 'soft-teal': '#E6F5F3', 'soft-blue': '#EAF4F8', muted: '#668094', line: '#D9E5EC', rainfall: '#D59A36', warning: '#C58B22', danger: '#C94C4C', ai: '#7658B5' }, fontFamily: { heading: ['Manrope', 'sans-serif'], sans: ['Inter', 'sans-serif'] }, maxWidth: { content: '1280px', application: '1440px' }, borderRadius: { ui: '14px', control: '10px' } } }, plugins: [] } satisfies Config

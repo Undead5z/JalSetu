@@ -1,0 +1,14 @@
+{
+  "source_identifier": "cgwb-india-wris-groundwater",
+  "name": "CGWB / India-WRIS groundwater monitoring",
+  "provider": "Central Ground Water Board / National Water Informatics Centre",
+  "access_url": "https://nwdp.nwic.gov.in/dataset/",
+  "license": null,
+  "dataset_version": null,
+  "coverage": "Candidate Karnataka groundwater monitoring and telemetry catalogues",
+  "temporal_coverage": null,
+  "measurement_candidates": ["groundwater level, unit and datum to be verified per export"],
+  "ingestion_status": "blocked_export_access_and_license_not_verified",
+  "citation": "CGWB / NWIC catalogue record; exact dataset citation must be copied from the approved export.",
+  "notes": ["A Karnataka telemetry dataset appears in NWDP search results, but this environment could not retrieve its dataset page/export metadata.", "No station coordinates, observation values, unit/datum, licence, or export URL were verified.", "No pilot region is selected and no groundwater observations will be imported until an authoritative machine-readable export is obtained and reviewed."]
+}
